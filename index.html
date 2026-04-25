@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ms">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Harris Idzham</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" </head>
+
+<body>
+
+    <nav>
+        <div class="logo">HI.</div>
+        <ul class="nav-links">
+            <li><a onclick="showPage('home')" class="active" id="nav-home">Utama</a></li>
+            <li><a onclick="showPage('about')" id="nav-about">Tentang Saya</a></li>
+            <li><a onclick="showPage('contact')" id="nav-contact">Hubungi</a></li>
+        </ul>
+    </nav>
+
+    <!-- HOME -->
+    <div class="page active" id="home">
+        <div class="home-bg"></div>
+        <div class="grid-lines"></div>
+        <div class="hero-content">
+            <div class="hero-tag">✦ Web Developer & Designer</div>
+            <h1 class="hero-name">Harris<br><span>Idzham</span></h1>
+            <p class="hero-role">Saya membina pengalaman web yang indah, pantas, dan mudah digunakan. Bersemangat dalam
+                reka bentuk antara muka dan pembangunan front-end moden.</p>
+            <div class="hero-btns">
+                <button class="btn btn-primary" onclick="showPage('contact')">Hubungi Saya</button>
+                <button class="btn btn-outline" onclick="showPage('about')">Tentang Saya →</button>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-item">
+                <div class="stat-num">3+</div>
+                <div class="stat-label">Projek</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">0</div>
+                <div class="stat-label">Tahun Pengalaman</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">6+</div>
+                <div class="stat-label">Teknologi</div>
+            </div>
+        </div>
+        <div class="skills-strip">
+            <span class="skill-pill">HTML5</span>
+            <span class="skill-pill">CSS3</span>
+            <span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">MySQL</span>
+            <span class="skill-pill">Git</span>
+            <span class="skill-pill">Figma</span>
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+    <div class="page" id="about">
+        <div class="section-title">Tentang <span>Saya</span></div>
+        <div class="section-sub">Latar Belakang & Kemahiran</div>
+        <div class="about-grid">
+            <div class="about-text">
+                <p>Saya Harris Idzham, seorang pelajar Diploma Teknologi Pembangunan Aplikasi (Web & Mobile) yang
+                    bersemangat dalam dunia pembangunan web.</p>
+                <p>Fokus utama saya ialah pembangunan front-end menggunakan HTML, CSS, dan JavaScript. Saya juga
+                    mempelajari cara mengintegrasikan API dan menghoskan laman web secara live.</p>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-name">HTML / CSS</div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" style="width:90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-name">JavaScript</div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" style="width:75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-name">Javascript</div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" style="width:60%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-name">MySQL / PHP</div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" style="width:65%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="tl-dot"></div>
+                    <div class="tl-content">
+                        <div class="tl-year">2024 – Sekarang</div>
+                        <div class="tl-title">Diploma Teknologi Pembangunan Aplikasi</div>
+                        <div class="tl-desc">Jabatan Tenaga Manusia — Mempelajari pembangunan web dan mobile secara
+                            profesional.</div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="tl-dot"></div>
+                    <div class="tl-content">
+                        <div class="tl-year">2023</div>
+                        <div class="tl-title">Sijil Pelajaran Malaysia (SPM)</div>
+                        <div class="tl-desc">Lulus dengan keputusan cemerlang dalam subjek Sains Komputer dan Matematik.
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="tl-dot"></div>
+                    <div class="tl-content">
+                        <div class="tl-year">2022</div>
+                        <div class="tl-title">Projek Pertama — Laman Web Sekolah</div>
+                        <div class="tl-desc">Membangunkan laman web profil sekolah sebagai projek peribadi menggunakan
+                            HTML & CSS.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="page" id="contact">
+        <div class="section-title">Hubungi <span>Saya</span></div>
+        <div class="section-sub">Hantar Mesej atau Tanya Apa Sahaja</div>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>Mari Berkolaborasi</h3>
+                <p style="color:#bbb; font-size:0.95rem; line-height:1.8; margin-bottom:2rem;">Saya terbuka untuk projek
+                    freelance, kerjasama, atau sebarang pertanyaan berkenaan web development.</p>
+                <div class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <div class="contact-detail">
+                        <span>E-mel</span>
+                        <strong>harrisvcom@gmail.com</strong>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📱</div>
+                    <div class="contact-detail">
+                        <span>Telefon</span>
+                        <strong>+60 11-3967 6778</strong>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div class="contact-detail">
+                        <span>Lokasi</span>
+                        <strong>Kuala Lumpur, Malaysia</strong>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Nama</label>
+                            <input type="text" id="f-name" placeholder="Nama anda" />
+                        </div>
+                        <div class="form-group">
+                            <label>E-mel</label>
+                            <input type="email" id="f-email" placeholder="email@contoh.com" />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Subjek</label>
+                        <input type="text" id="f-subject" placeholder="Berkenaan..." />
+                    </div>
+                    <div class="form-group">
+                        <label>Mesej</label>
+                        <textarea id="f-msg" placeholder="Tulis mesej anda di sini..."></textarea>
+                    </div>
+                    <button class="btn btn-primary" onclick="submitForm()">Hantar Mesej →</button>
+                    <div class="submit-msg" id="submit-msg">✓ Mesej berjaya dihantar!</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 Harris Idzham · Dibina dengan HTML, CSS & JavaScript</p>
+    </footer>
+
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
